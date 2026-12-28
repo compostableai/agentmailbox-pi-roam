@@ -1,0 +1,28 @@
+.screen {
+	box-sizing: border-box;
+	inline-size: 100%;
+	max-inline-size: 46rem;
+	margin-inline: auto;
+	padding: var(--semantic-dimension-space-gap-large) var(--semantic-dimension-space-gap-medium);
+}
+
+/* An email's text as it was written: its own lines, and no word wider than the page. */
+.text {
+	white-space: pre-wrap;
+	overflow-wrap: anywhere;
+}
+
+.value {
+	overflow-wrap: anywhere;
+}
+
+.quiet {
+	color: var(--semantic-color-text-secondary);
+}
+
+.steps {
+	display: grid;
+	gap: var(--semantic-dimension-space-gap-small);
+	margin: 0;
+	padding-inline-start: 1.25rem;
+}

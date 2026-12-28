@@ -1,0 +1,9 @@
+{
+	"$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+	"name": "agentmailbox",
+	"version": "0.1.0",
+	"title": "AgentMailbox",
+	"icon": "inbox",
+	"description": "Gives your agent its own email address. It reads what comes in, answers, and asks you before anything goes out.",
+	"requires": ["pi.harness", "pi.secrets", "pi.sessions", "pi.transcript"]
+}
